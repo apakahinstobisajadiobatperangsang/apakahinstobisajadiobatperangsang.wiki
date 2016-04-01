@@ -1,28 +1,3 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<html>
-    <head>
-        <meta content="text/html; charset=iso-8859-1" http-equiv="Content-Type" />
-        <title>Apakah Insto Bisa Jadi Obat Perangsang Cara Ngebesarin Penis Alami Membesarkn Panjangin Pennis</title>
-        <meta content="1 days" name="revisit-after" />
-        <meta content="Global" name="distribution" />
-        <meta content="general" name="rating" />
-        <meta content="apakah insto bisa jadi obat perangsang,cara ngebesarin penis,cara alami membesarkn penis,cara membesarkn penis alami,cara panjangin penis alami,cara membesarkn penis,cara alami membesarkan pennis,bonekah sex,cara memperbesar fenis,cara alami memperbesar pennis,cara panjangin penis,alatbantusekwanita,cara gedein peler,cara membesarkan pennis,apakah insto bisa jadi obat perangsang,cara memperbesar pinis,cara membesarkan pinis,alat pembesar klamin pria,cara alami gedein penis,cara gedein penis alami,cara besarin penis alami,obat perasang wanita,cara memperbesar panis,cara alami memperbesarkan penis,cara memperbesarkan penis alami,alat bantu sexsualitas,cara alami memperbesar pelir,alat2 bantu sex,cara memperbesarkan penis" name="keywords" />
-        <meta content="Apakah insto bisa jadi obat perangsang membesarkn panjangin pennis membesarkan bonekah sex memperbesar fenis alatbantusekwanita gedein peler apakah insto bisa jadi obat perangsang pinis alat pembesar klamin pria besarin perasang wanita panis memperbesarkan bantu sexsualitas pelir alat2" name="description" />
-        <meta content="True" name="MSSmartTagsPreventParsing" />
-        <base target="_blank" />
-
-<script type="text/javascript">var switchTo5x=true;</script>
-<script type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script>
-<script type="text/javascript" src="http://s.sharethis.com/loader.js"></script>
-        
-<script src='http://apis.google.com/js/plusone.js' type='text/javascript'>
-{lang: &#39;id&#39;}
-</script>
-        
-    </head>
-
-<body>
-
 <h1 align="center"><span style="font-weight: 400"><font size="3">apakah insto bisa jadi obat perangsang cara ngebesarin penis alami membesarkn panjangin membesarkan pennis bonekah sex memperbesar fenis alatbantusekwanita gedein peler apakah insto bisa jadi obat perangsang pinis alat pembesar klamin pria besarin perasang wanita panis memperbesarkan bantu sexsualitas pelir alat2</font></span></h1>
 
 
@@ -2755,7 +2730,3 @@ ayam artis anak alamat info gambar foto shirah shira bugil
 <a href="https://web.facebook.com/PRIA-Hidung-Belang-Bandung-512167952295596">
 <span style="text-decoration: none"><font color="#000000">pria hidung belang</font></span></a></p>
 </center>
-
-</body>
-
-</html>
